@@ -1,6 +1,6 @@
 # Student Management REST API (Spring Boot)
 
-**Author:** Alif Ahmed Joy (ID: IT24015), Department of ICT, MBSTU
+**Author:** Mohitul Islam (ID: IT24065), Department of ICT, MBSTU
 **Assignment:** RESTful Application - Student Management REST API Using Spring Boot
 
 A simple RESTful web application that manages student information with CRUD operations.
